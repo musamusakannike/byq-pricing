@@ -687,7 +687,7 @@ export default function PricingPage() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-6 text-center text-5xl sm:text-6xl md:text-7xl font-bold leading-[1.1] tracking-tight"
+          className="mt-6 text-center text-5xl sm:text-6xl md:text-7xl font-medium leading-[1.1] tracking-tight"
         >
           <span
             style={{ color: "var(--heading-gradient-start)" }}
