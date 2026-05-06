@@ -547,7 +547,7 @@ function PricingCard({
 
       {/* CTA */}
       <button
-        className="mt-6 w-full py-3 rounded-full text-sm font-medium flex items-center justify-center gap-2 cursor-pointer hover:opacity-90 active:scale-[0.98]"
+        className="mt-6 w-full py-3 rounded text-sm font-medium flex items-center justify-center gap-2 cursor-pointer hover:opacity-90 active:scale-[0.98]"
         style={ctaStyles[plan.cta.variant]}
       >
         {plan.cta.text}
@@ -674,8 +674,8 @@ export default function PricingPage() {
           <span
             className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold tracking-[0.1em] uppercase"
             style={{
-              backgroundColor: "var(--badge-bg)",
-              color: "var(--badge-text)",
+              backgroundColor: "#0070708",
+              color: "#333",
             }}
           >
             Pricing
