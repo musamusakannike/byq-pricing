@@ -1,26 +1,105 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  /* Light mode colors */
+  --background: #f5f0ea;
   --foreground: #171717;
+  --card-bg: #ffffff;
+  --card-border: #e5e5e5;
+  --muted-text: #737373;
+  --heading-gradient-start: #171717;
+  --heading-gradient-end: #a3a3a3;
+  --badge-bg: #fef9c3;
+  --badge-text: #713f12;
+  --toggle-bg: #e5e5e5;
+  --toggle-active-bg: #171717;
+  --toggle-active-text: #ffffff;
+  --toggle-inactive-text: #525252;
+  --navbar-bg: #ffffff;
+  --navbar-border: #e5e5e5;
+  --navbar-text: #171717;
+  --btn-primary-bg: #a3e635;
+  --btn-primary-text: #171717;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-border: #d4d4d4;
+  --btn-secondary-text: #171717;
+  --btn-ultra-bg: #facc15;
+  --btn-ultra-text: #171717;
+  --feature-icon: #a3a3a3;
+  --feature-text: #525252;
+  --section-label: #737373;
+  --ultra-badge-bg: #171717;
+  --ultra-badge-text: #ffffff;
+  --login-btn-bg: transparent;
+  --login-btn-border: #d4d4d4;
+  --login-btn-text: #171717;
+  --explore-btn-bg: #171717;
+  --explore-btn-text: #ffffff;
+  --theme-toggle-text: #171717;
+  --ultra-card-border: #d4d4d4;
+  --price-text: #171717;
+  --sub-price-text: #525252;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-raveo);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --card-bg: #171717;
+  --card-border: #262626;
+  --muted-text: #a3a3a3;
+  --heading-gradient-start: #ffffff;
+  --heading-gradient-end: #525252;
+  --badge-bg: #422006;
+  --badge-text: #fef08a;
+  --toggle-bg: #262626;
+  --toggle-active-bg: #ffffff;
+  --toggle-active-text: #171717;
+  --toggle-inactive-text: #a3a3a3;
+  --navbar-bg: #171717;
+  --navbar-border: #262626;
+  --navbar-text: #ededed;
+  --btn-primary-bg: #a3e635;
+  --btn-primary-text: #171717;
+  --btn-secondary-bg: transparent;
+  --btn-secondary-border: #404040;
+  --btn-secondary-text: #ededed;
+  --btn-ultra-bg: #facc15;
+  --btn-ultra-text: #171717;
+  --feature-icon: #737373;
+  --feature-text: #a3a3a3;
+  --section-label: #737373;
+  --ultra-badge-bg: #ededed;
+  --ultra-badge-text: #171717;
+  --login-btn-bg: transparent;
+  --login-btn-border: #404040;
+  --login-btn-text: #ededed;
+  --explore-btn-bg: #ededed;
+  --explore-btn-text: #171717;
+  --theme-toggle-text: #ededed;
+  --ultra-card-border: #404040;
+  --price-text: #ededed;
+  --sub-price-text: #a3a3a3;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions for theme changes */
+*, *::before, *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Override transitions for interactive elements */
+button, a {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
 }
